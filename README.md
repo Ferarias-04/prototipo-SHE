@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner_she.jpg" alt="SHE - Search Hospital Employees" width="100%"></p>
+
 # SHE – Search Hospital Employees (prototip app mòbil)
 
 Sistema de localització del personal del bloc quirúrgic de l'**Hospital Mar i Muntanya** (fictici) basat en etiquetes BLE, pantalles de passadís i aplicació mòbil per al personal sanitari, pensat per localitzar companys i enviar avisos interns sense megafonia.
@@ -66,3 +68,9 @@ Prototip dissenyat i generat amb **Google AI Studio**.
 
 - Connectar l'aplicació amb el servidor local del bloc quirúrgic mitjançant **WebSocket / MQTT** per rebre posicions BLE i avisos en temps real.
 - Desenvolupar l'aplicació **Android nativa amb Kotlin** (i Jetpack Compose / Material Design 3) integrant el lector NFC/BLE real.
+
+## Cartell del projecte
+
+<p align="center"><a href="docs/poster_she.pdf"><img src="docs/poster_she.jpg" alt="Cartell SHE" width="480"></a></p>
+
+Cartell complet en PDF: [docs/poster_she.pdf](docs/poster_she.pdf)
